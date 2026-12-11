@@ -1,0 +1,1505 @@
+[gd_scene load_steps=88 format=3]
+
+[ext_resource type="Texture2D" path="res://art/floor_0.png" id="1_t1"]
+[ext_resource type="Texture2D" path="res://art/wall_arch.png" id="1_t10"]
+[ext_resource type="Texture2D" path="res://art/wall_low.png" id="1_t11"]
+[ext_resource type="Texture2D" path="res://art/column.png" id="1_t12"]
+[ext_resource type="Texture2D" path="res://art/bones.png" id="1_t13"]
+[ext_resource type="Texture2D" path="res://art/rubble.png" id="1_t14"]
+[ext_resource type="Texture2D" path="res://art/candles.png" id="1_t15"]
+[ext_resource type="Texture2D" path="res://art/monster_skeleton.png" id="1_t16"]
+[ext_resource type="Texture2D" path="res://art/glow.png" id="1_t17"]
+[ext_resource type="Texture2D" path="res://art/vignette.png" id="1_t18"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_idle_down_1.png" id="1_t19"]
+[ext_resource type="Texture2D" path="res://art/floor_1.png" id="1_t2"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_idle_down_2.png" id="1_t20"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_idle_down_3.png" id="1_t21"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_idle_down_4.png" id="1_t22"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_idle_down-right_1.png" id="1_t23"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_idle_down-right_2.png" id="1_t24"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_idle_down-right_3.png" id="1_t25"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_idle_down-right_4.png" id="1_t26"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_idle_right_1.png" id="1_t27"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_idle_right_2.png" id="1_t28"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_idle_right_3.png" id="1_t29"]
+[ext_resource type="Texture2D" path="res://art/floor_2.png" id="1_t3"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_idle_right_4.png" id="1_t30"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_idle_up-right_1.png" id="1_t31"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_idle_up-right_2.png" id="1_t32"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_idle_up-right_3.png" id="1_t33"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_idle_up-right_4.png" id="1_t34"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_idle_up_1.png" id="1_t35"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_idle_up_2.png" id="1_t36"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_idle_up_3.png" id="1_t37"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_idle_up_4.png" id="1_t38"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_idle_up-left_1.png" id="1_t39"]
+[ext_resource type="Texture2D" path="res://art/floor_3.png" id="1_t4"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_idle_up-left_2.png" id="1_t40"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_idle_up-left_3.png" id="1_t41"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_idle_up-left_4.png" id="1_t42"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_idle_left_1.png" id="1_t43"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_idle_left_2.png" id="1_t44"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_idle_left_3.png" id="1_t45"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_idle_left_4.png" id="1_t46"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_idle_down-left_1.png" id="1_t47"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_idle_down-left_2.png" id="1_t48"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_idle_down-left_3.png" id="1_t49"]
+[ext_resource type="Texture2D" path="res://art/floor_seal.png" id="1_t5"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_idle_down-left_4.png" id="1_t50"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_walk_down_1.png" id="1_t51"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_walk_down_2.png" id="1_t52"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_walk_down_3.png" id="1_t53"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_walk_down_4.png" id="1_t54"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_walk_down-right_1.png" id="1_t55"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_walk_down-right_2.png" id="1_t56"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_walk_down-right_3.png" id="1_t57"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_walk_down-right_4.png" id="1_t58"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_walk_right_1.png" id="1_t59"]
+[ext_resource type="Texture2D" path="res://art/floor_rock.png" id="1_t6"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_walk_right_2.png" id="1_t60"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_walk_right_3.png" id="1_t61"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_walk_right_4.png" id="1_t62"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_walk_up-right_1.png" id="1_t63"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_walk_up-right_2.png" id="1_t64"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_walk_up-right_3.png" id="1_t65"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_walk_up-right_4.png" id="1_t66"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_walk_up_1.png" id="1_t67"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_walk_up_2.png" id="1_t68"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_walk_up_3.png" id="1_t69"]
+[ext_resource type="Texture2D" path="res://art/wall_0.png" id="1_t7"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_walk_up_4.png" id="1_t70"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_walk_up-left_1.png" id="1_t71"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_walk_up-left_2.png" id="1_t72"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_walk_up-left_3.png" id="1_t73"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_walk_up-left_4.png" id="1_t74"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_walk_left_1.png" id="1_t75"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_walk_left_2.png" id="1_t76"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_walk_left_3.png" id="1_t77"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_walk_left_4.png" id="1_t78"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_walk_down-left_1.png" id="1_t79"]
+[ext_resource type="Texture2D" path="res://art/wall_1.png" id="1_t8"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_walk_down-left_2.png" id="1_t80"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_walk_down-left_3.png" id="1_t81"]
+[ext_resource type="Texture2D" path="res://art/gatekeeper_walk_down-left_4.png" id="1_t82"]
+[ext_resource type="Texture2D" path="res://art/torch_0.png" id="1_t83"]
+[ext_resource type="Texture2D" path="res://art/torch_1.png" id="1_t84"]
+[ext_resource type="Texture2D" path="res://art/torch_2.png" id="1_t85"]
+[ext_resource type="Texture2D" path="res://art/wall_window.png" id="1_t9"]
+[ext_resource type="Script" path="res://room.gd" id="1_roomgd"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gk"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_t19")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t20")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t21")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t22")
+}],
+"loop": true,
+"name": &"idle_down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_t23")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t24")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t25")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t26")
+}],
+"loop": true,
+"name": &"idle_down-right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_t27")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t28")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t29")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t30")
+}],
+"loop": true,
+"name": &"idle_right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_t31")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t32")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t33")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t34")
+}],
+"loop": true,
+"name": &"idle_up-right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_t35")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t36")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t37")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t38")
+}],
+"loop": true,
+"name": &"idle_up",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_t39")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t40")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t41")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t42")
+}],
+"loop": true,
+"name": &"idle_up-left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_t43")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t44")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t45")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t46")
+}],
+"loop": true,
+"name": &"idle_left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_t47")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t48")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t49")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t50")
+}],
+"loop": true,
+"name": &"idle_down-left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_t51")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t52")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t53")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t54")
+}],
+"loop": true,
+"name": &"walk_down",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_t55")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t56")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t57")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t58")
+}],
+"loop": true,
+"name": &"walk_down-right",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_t59")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t60")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t61")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t62")
+}],
+"loop": true,
+"name": &"walk_right",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_t63")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t64")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t65")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t66")
+}],
+"loop": true,
+"name": &"walk_up-right",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_t67")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t68")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t69")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t70")
+}],
+"loop": true,
+"name": &"walk_up",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_t71")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t72")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t73")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t74")
+}],
+"loop": true,
+"name": &"walk_up-left",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_t75")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t76")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t77")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t78")
+}],
+"loop": true,
+"name": &"walk_left",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_t79")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t80")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t81")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t82")
+}],
+"loop": true,
+"name": &"walk_down-left",
+"speed": 8.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_torch"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_t83")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t84")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_t85")
+}],
+"loop": true,
+"name": &"flicker",
+"speed": 8.0
+}]
+
+[node name="Room" type="Node2D"]
+script = ExtResource("1_roomgd")
+
+[node name="Darkness" type="CanvasModulate" parent="."]
+color = Color(0.22, 0.23, 0.3, 1)
+
+[node name="Camera" type="Camera2D" parent="."]
+position = Vector2(640, 340)
+zoom = Vector2(1.28, 1.28)
+
+[node name="Floor" type="Node2D" parent="."]
+z_index = -100
+
+[node name="Rock_-1_-1" type="Sprite2D" parent="Floor"]
+position = Vector2(560, 178)
+texture = ExtResource("1_t6")
+
+[node name="Rock_-1_0" type="Sprite2D" parent="Floor"]
+position = Vector2(528, 194)
+texture = ExtResource("1_t6")
+
+[node name="Rock_-1_1" type="Sprite2D" parent="Floor"]
+position = Vector2(496, 210)
+texture = ExtResource("1_t6")
+
+[node name="Rock_-1_2" type="Sprite2D" parent="Floor"]
+position = Vector2(464, 226)
+texture = ExtResource("1_t6")
+
+[node name="Rock_-1_3" type="Sprite2D" parent="Floor"]
+position = Vector2(432, 242)
+texture = ExtResource("1_t6")
+
+[node name="Rock_-1_4" type="Sprite2D" parent="Floor"]
+position = Vector2(400, 258)
+texture = ExtResource("1_t6")
+
+[node name="Rock_-1_5" type="Sprite2D" parent="Floor"]
+position = Vector2(368, 274)
+texture = ExtResource("1_t6")
+
+[node name="Rock_-1_6" type="Sprite2D" parent="Floor"]
+position = Vector2(336, 290)
+texture = ExtResource("1_t6")
+
+[node name="Rock_-1_7" type="Sprite2D" parent="Floor"]
+position = Vector2(304, 306)
+texture = ExtResource("1_t6")
+
+[node name="Rock_-1_8" type="Sprite2D" parent="Floor"]
+position = Vector2(272, 322)
+texture = ExtResource("1_t6")
+
+[node name="Rock_-1_9" type="Sprite2D" parent="Floor"]
+position = Vector2(240, 338)
+texture = ExtResource("1_t6")
+
+[node name="Rock_0_-1" type="Sprite2D" parent="Floor"]
+position = Vector2(592, 194)
+texture = ExtResource("1_t6")
+
+[node name="Rock_0_9" type="Sprite2D" parent="Floor"]
+position = Vector2(272, 354)
+texture = ExtResource("1_t6")
+
+[node name="Rock_1_-1" type="Sprite2D" parent="Floor"]
+position = Vector2(624, 210)
+texture = ExtResource("1_t6")
+
+[node name="Rock_1_9" type="Sprite2D" parent="Floor"]
+position = Vector2(304, 370)
+texture = ExtResource("1_t6")
+
+[node name="Rock_2_-1" type="Sprite2D" parent="Floor"]
+position = Vector2(656, 226)
+texture = ExtResource("1_t6")
+
+[node name="Rock_2_9" type="Sprite2D" parent="Floor"]
+position = Vector2(336, 386)
+texture = ExtResource("1_t6")
+
+[node name="Rock_3_-1" type="Sprite2D" parent="Floor"]
+position = Vector2(688, 242)
+texture = ExtResource("1_t6")
+
+[node name="Rock_3_9" type="Sprite2D" parent="Floor"]
+position = Vector2(368, 402)
+texture = ExtResource("1_t6")
+
+[node name="Rock_4_-1" type="Sprite2D" parent="Floor"]
+position = Vector2(720, 258)
+texture = ExtResource("1_t6")
+
+[node name="Rock_4_9" type="Sprite2D" parent="Floor"]
+position = Vector2(400, 418)
+texture = ExtResource("1_t6")
+
+[node name="Rock_5_-1" type="Sprite2D" parent="Floor"]
+position = Vector2(752, 274)
+texture = ExtResource("1_t6")
+
+[node name="Rock_5_9" type="Sprite2D" parent="Floor"]
+position = Vector2(432, 434)
+texture = ExtResource("1_t6")
+
+[node name="Rock_6_-1" type="Sprite2D" parent="Floor"]
+position = Vector2(784, 290)
+texture = ExtResource("1_t6")
+
+[node name="Rock_6_9" type="Sprite2D" parent="Floor"]
+position = Vector2(464, 450)
+texture = ExtResource("1_t6")
+
+[node name="Rock_7_-1" type="Sprite2D" parent="Floor"]
+position = Vector2(816, 306)
+texture = ExtResource("1_t6")
+
+[node name="Rock_7_9" type="Sprite2D" parent="Floor"]
+position = Vector2(496, 466)
+texture = ExtResource("1_t6")
+
+[node name="Rock_8_-1" type="Sprite2D" parent="Floor"]
+position = Vector2(848, 322)
+texture = ExtResource("1_t6")
+
+[node name="Rock_8_9" type="Sprite2D" parent="Floor"]
+position = Vector2(528, 482)
+texture = ExtResource("1_t6")
+
+[node name="Rock_9_-1" type="Sprite2D" parent="Floor"]
+position = Vector2(880, 338)
+texture = ExtResource("1_t6")
+
+[node name="Rock_9_9" type="Sprite2D" parent="Floor"]
+position = Vector2(560, 498)
+texture = ExtResource("1_t6")
+
+[node name="Rock_10_-1" type="Sprite2D" parent="Floor"]
+position = Vector2(912, 354)
+texture = ExtResource("1_t6")
+
+[node name="Rock_10_9" type="Sprite2D" parent="Floor"]
+position = Vector2(592, 514)
+texture = ExtResource("1_t6")
+
+[node name="Rock_11_-1" type="Sprite2D" parent="Floor"]
+position = Vector2(944, 370)
+texture = ExtResource("1_t6")
+
+[node name="Rock_11_9" type="Sprite2D" parent="Floor"]
+position = Vector2(624, 530)
+texture = ExtResource("1_t6")
+
+[node name="Rock_12_-1" type="Sprite2D" parent="Floor"]
+position = Vector2(976, 386)
+texture = ExtResource("1_t6")
+
+[node name="Rock_12_9" type="Sprite2D" parent="Floor"]
+position = Vector2(656, 546)
+texture = ExtResource("1_t6")
+
+[node name="Rock_13_-1" type="Sprite2D" parent="Floor"]
+position = Vector2(1008, 402)
+texture = ExtResource("1_t6")
+
+[node name="Rock_13_9" type="Sprite2D" parent="Floor"]
+position = Vector2(688, 562)
+texture = ExtResource("1_t6")
+
+[node name="Rock_14_-1" type="Sprite2D" parent="Floor"]
+position = Vector2(1040, 418)
+texture = ExtResource("1_t6")
+
+[node name="Rock_14_0" type="Sprite2D" parent="Floor"]
+position = Vector2(1008, 434)
+texture = ExtResource("1_t6")
+
+[node name="Rock_14_1" type="Sprite2D" parent="Floor"]
+position = Vector2(976, 450)
+texture = ExtResource("1_t6")
+
+[node name="Rock_14_2" type="Sprite2D" parent="Floor"]
+position = Vector2(944, 466)
+texture = ExtResource("1_t6")
+
+[node name="Rock_14_3" type="Sprite2D" parent="Floor"]
+position = Vector2(912, 482)
+texture = ExtResource("1_t6")
+
+[node name="Rock_14_4" type="Sprite2D" parent="Floor"]
+position = Vector2(880, 498)
+texture = ExtResource("1_t6")
+
+[node name="Rock_14_5" type="Sprite2D" parent="Floor"]
+position = Vector2(848, 514)
+texture = ExtResource("1_t6")
+
+[node name="Rock_14_6" type="Sprite2D" parent="Floor"]
+position = Vector2(816, 530)
+texture = ExtResource("1_t6")
+
+[node name="Rock_14_7" type="Sprite2D" parent="Floor"]
+position = Vector2(784, 546)
+texture = ExtResource("1_t6")
+
+[node name="Rock_14_8" type="Sprite2D" parent="Floor"]
+position = Vector2(752, 562)
+texture = ExtResource("1_t6")
+
+[node name="Rock_14_9" type="Sprite2D" parent="Floor"]
+position = Vector2(720, 578)
+texture = ExtResource("1_t6")
+
+[node name="Floor_0_0" type="Sprite2D" parent="Floor"]
+position = Vector2(560, 210)
+texture = ExtResource("1_t1")
+
+[node name="Floor_0_1" type="Sprite2D" parent="Floor"]
+position = Vector2(528, 226)
+texture = ExtResource("1_t2")
+
+[node name="Floor_0_2" type="Sprite2D" parent="Floor"]
+position = Vector2(496, 242)
+texture = ExtResource("1_t3")
+
+[node name="Floor_0_3" type="Sprite2D" parent="Floor"]
+position = Vector2(464, 258)
+texture = ExtResource("1_t4")
+
+[node name="Floor_0_4" type="Sprite2D" parent="Floor"]
+position = Vector2(432, 274)
+texture = ExtResource("1_t1")
+
+[node name="Floor_0_5" type="Sprite2D" parent="Floor"]
+position = Vector2(400, 290)
+texture = ExtResource("1_t2")
+
+[node name="Floor_0_6" type="Sprite2D" parent="Floor"]
+position = Vector2(368, 306)
+texture = ExtResource("1_t3")
+
+[node name="Floor_0_7" type="Sprite2D" parent="Floor"]
+position = Vector2(336, 322)
+texture = ExtResource("1_t4")
+
+[node name="Floor_0_8" type="Sprite2D" parent="Floor"]
+position = Vector2(304, 338)
+texture = ExtResource("1_t1")
+
+[node name="Floor_1_0" type="Sprite2D" parent="Floor"]
+position = Vector2(592, 226)
+texture = ExtResource("1_t4")
+
+[node name="Floor_1_1" type="Sprite2D" parent="Floor"]
+position = Vector2(560, 242)
+texture = ExtResource("1_t1")
+
+[node name="Floor_1_2" type="Sprite2D" parent="Floor"]
+position = Vector2(528, 258)
+texture = ExtResource("1_t2")
+
+[node name="Floor_1_3" type="Sprite2D" parent="Floor"]
+position = Vector2(496, 274)
+texture = ExtResource("1_t3")
+
+[node name="Floor_1_4" type="Sprite2D" parent="Floor"]
+position = Vector2(464, 290)
+texture = ExtResource("1_t4")
+
+[node name="Floor_1_5" type="Sprite2D" parent="Floor"]
+position = Vector2(432, 306)
+texture = ExtResource("1_t1")
+
+[node name="Floor_1_6" type="Sprite2D" parent="Floor"]
+position = Vector2(400, 322)
+texture = ExtResource("1_t2")
+
+[node name="Floor_1_7" type="Sprite2D" parent="Floor"]
+position = Vector2(368, 338)
+texture = ExtResource("1_t3")
+
+[node name="Floor_1_8" type="Sprite2D" parent="Floor"]
+position = Vector2(336, 354)
+texture = ExtResource("1_t4")
+
+[node name="Floor_2_0" type="Sprite2D" parent="Floor"]
+position = Vector2(624, 242)
+texture = ExtResource("1_t3")
+
+[node name="Floor_2_1" type="Sprite2D" parent="Floor"]
+position = Vector2(592, 258)
+texture = ExtResource("1_t4")
+
+[node name="Floor_2_2" type="Sprite2D" parent="Floor"]
+position = Vector2(560, 274)
+texture = ExtResource("1_t1")
+
+[node name="Floor_2_3" type="Sprite2D" parent="Floor"]
+position = Vector2(528, 290)
+texture = ExtResource("1_t2")
+
+[node name="Floor_2_4" type="Sprite2D" parent="Floor"]
+position = Vector2(496, 306)
+texture = ExtResource("1_t3")
+
+[node name="Floor_2_5" type="Sprite2D" parent="Floor"]
+position = Vector2(464, 322)
+texture = ExtResource("1_t4")
+
+[node name="Floor_2_6" type="Sprite2D" parent="Floor"]
+position = Vector2(432, 338)
+texture = ExtResource("1_t1")
+
+[node name="Floor_2_7" type="Sprite2D" parent="Floor"]
+position = Vector2(400, 354)
+texture = ExtResource("1_t2")
+
+[node name="Floor_2_8" type="Sprite2D" parent="Floor"]
+position = Vector2(368, 370)
+texture = ExtResource("1_t3")
+
+[node name="Floor_3_0" type="Sprite2D" parent="Floor"]
+position = Vector2(656, 258)
+texture = ExtResource("1_t2")
+
+[node name="Floor_3_1" type="Sprite2D" parent="Floor"]
+position = Vector2(624, 274)
+texture = ExtResource("1_t3")
+
+[node name="Floor_3_2" type="Sprite2D" parent="Floor"]
+position = Vector2(592, 290)
+texture = ExtResource("1_t4")
+
+[node name="Floor_3_3" type="Sprite2D" parent="Floor"]
+position = Vector2(560, 306)
+texture = ExtResource("1_t1")
+
+[node name="Floor_3_4" type="Sprite2D" parent="Floor"]
+position = Vector2(528, 322)
+texture = ExtResource("1_t2")
+
+[node name="Floor_3_5" type="Sprite2D" parent="Floor"]
+position = Vector2(496, 338)
+texture = ExtResource("1_t3")
+
+[node name="Floor_3_6" type="Sprite2D" parent="Floor"]
+position = Vector2(464, 354)
+texture = ExtResource("1_t4")
+
+[node name="Floor_3_7" type="Sprite2D" parent="Floor"]
+position = Vector2(432, 370)
+texture = ExtResource("1_t1")
+
+[node name="Floor_3_8" type="Sprite2D" parent="Floor"]
+position = Vector2(400, 386)
+texture = ExtResource("1_t2")
+
+[node name="Floor_4_0" type="Sprite2D" parent="Floor"]
+position = Vector2(688, 274)
+texture = ExtResource("1_t1")
+
+[node name="Floor_4_1" type="Sprite2D" parent="Floor"]
+position = Vector2(656, 290)
+texture = ExtResource("1_t2")
+
+[node name="Floor_4_2" type="Sprite2D" parent="Floor"]
+position = Vector2(624, 306)
+texture = ExtResource("1_t3")
+
+[node name="Floor_4_3" type="Sprite2D" parent="Floor"]
+position = Vector2(592, 322)
+texture = ExtResource("1_t4")
+
+[node name="Floor_4_4" type="Sprite2D" parent="Floor"]
+position = Vector2(560, 338)
+texture = ExtResource("1_t1")
+
+[node name="Floor_4_5" type="Sprite2D" parent="Floor"]
+position = Vector2(528, 354)
+texture = ExtResource("1_t2")
+
+[node name="Floor_4_6" type="Sprite2D" parent="Floor"]
+position = Vector2(496, 370)
+texture = ExtResource("1_t3")
+
+[node name="Floor_4_7" type="Sprite2D" parent="Floor"]
+position = Vector2(464, 386)
+texture = ExtResource("1_t4")
+
+[node name="Floor_4_8" type="Sprite2D" parent="Floor"]
+position = Vector2(432, 402)
+texture = ExtResource("1_t1")
+
+[node name="Floor_5_0" type="Sprite2D" parent="Floor"]
+position = Vector2(720, 290)
+texture = ExtResource("1_t4")
+
+[node name="Floor_5_1" type="Sprite2D" parent="Floor"]
+position = Vector2(688, 306)
+texture = ExtResource("1_t1")
+
+[node name="Floor_5_2" type="Sprite2D" parent="Floor"]
+position = Vector2(656, 322)
+texture = ExtResource("1_t2")
+
+[node name="Floor_5_3" type="Sprite2D" parent="Floor"]
+position = Vector2(624, 338)
+texture = ExtResource("1_t3")
+
+[node name="Floor_5_4" type="Sprite2D" parent="Floor"]
+position = Vector2(592, 354)
+texture = ExtResource("1_t5")
+
+[node name="Floor_5_5" type="Sprite2D" parent="Floor"]
+position = Vector2(560, 370)
+texture = ExtResource("1_t1")
+
+[node name="Floor_5_6" type="Sprite2D" parent="Floor"]
+position = Vector2(528, 386)
+texture = ExtResource("1_t2")
+
+[node name="Floor_5_7" type="Sprite2D" parent="Floor"]
+position = Vector2(496, 402)
+texture = ExtResource("1_t3")
+
+[node name="Floor_5_8" type="Sprite2D" parent="Floor"]
+position = Vector2(464, 418)
+texture = ExtResource("1_t4")
+
+[node name="Floor_6_0" type="Sprite2D" parent="Floor"]
+position = Vector2(752, 306)
+texture = ExtResource("1_t3")
+
+[node name="Floor_6_1" type="Sprite2D" parent="Floor"]
+position = Vector2(720, 322)
+texture = ExtResource("1_t4")
+
+[node name="Floor_6_2" type="Sprite2D" parent="Floor"]
+position = Vector2(688, 338)
+texture = ExtResource("1_t1")
+
+[node name="Floor_6_3" type="Sprite2D" parent="Floor"]
+position = Vector2(656, 354)
+texture = ExtResource("1_t2")
+
+[node name="Floor_6_4" type="Sprite2D" parent="Floor"]
+position = Vector2(624, 370)
+texture = ExtResource("1_t3")
+
+[node name="Floor_6_5" type="Sprite2D" parent="Floor"]
+position = Vector2(592, 386)
+texture = ExtResource("1_t4")
+
+[node name="Floor_6_6" type="Sprite2D" parent="Floor"]
+position = Vector2(560, 402)
+texture = ExtResource("1_t1")
+
+[node name="Floor_6_7" type="Sprite2D" parent="Floor"]
+position = Vector2(528, 418)
+texture = ExtResource("1_t2")
+
+[node name="Floor_6_8" type="Sprite2D" parent="Floor"]
+position = Vector2(496, 434)
+texture = ExtResource("1_t3")
+
+[node name="Floor_7_0" type="Sprite2D" parent="Floor"]
+position = Vector2(784, 322)
+texture = ExtResource("1_t2")
+
+[node name="Floor_7_1" type="Sprite2D" parent="Floor"]
+position = Vector2(752, 338)
+texture = ExtResource("1_t3")
+
+[node name="Floor_7_2" type="Sprite2D" parent="Floor"]
+position = Vector2(720, 354)
+texture = ExtResource("1_t4")
+
+[node name="Floor_7_3" type="Sprite2D" parent="Floor"]
+position = Vector2(688, 370)
+texture = ExtResource("1_t1")
+
+[node name="Floor_7_4" type="Sprite2D" parent="Floor"]
+position = Vector2(656, 386)
+texture = ExtResource("1_t2")
+
+[node name="Floor_7_5" type="Sprite2D" parent="Floor"]
+position = Vector2(624, 402)
+texture = ExtResource("1_t3")
+
+[node name="Floor_7_6" type="Sprite2D" parent="Floor"]
+position = Vector2(592, 418)
+texture = ExtResource("1_t4")
+
+[node name="Floor_7_7" type="Sprite2D" parent="Floor"]
+position = Vector2(560, 434)
+texture = ExtResource("1_t1")
+
+[node name="Floor_7_8" type="Sprite2D" parent="Floor"]
+position = Vector2(528, 450)
+texture = ExtResource("1_t2")
+
+[node name="Floor_8_0" type="Sprite2D" parent="Floor"]
+position = Vector2(816, 338)
+texture = ExtResource("1_t1")
+
+[node name="Floor_8_1" type="Sprite2D" parent="Floor"]
+position = Vector2(784, 354)
+texture = ExtResource("1_t2")
+
+[node name="Floor_8_2" type="Sprite2D" parent="Floor"]
+position = Vector2(752, 370)
+texture = ExtResource("1_t3")
+
+[node name="Floor_8_3" type="Sprite2D" parent="Floor"]
+position = Vector2(720, 386)
+texture = ExtResource("1_t4")
+
+[node name="Floor_8_4" type="Sprite2D" parent="Floor"]
+position = Vector2(688, 402)
+texture = ExtResource("1_t1")
+
+[node name="Floor_8_5" type="Sprite2D" parent="Floor"]
+position = Vector2(656, 418)
+texture = ExtResource("1_t2")
+
+[node name="Floor_8_6" type="Sprite2D" parent="Floor"]
+position = Vector2(624, 434)
+texture = ExtResource("1_t3")
+
+[node name="Floor_8_7" type="Sprite2D" parent="Floor"]
+position = Vector2(592, 450)
+texture = ExtResource("1_t4")
+
+[node name="Floor_8_8" type="Sprite2D" parent="Floor"]
+position = Vector2(560, 466)
+texture = ExtResource("1_t1")
+
+[node name="Floor_9_0" type="Sprite2D" parent="Floor"]
+position = Vector2(848, 354)
+texture = ExtResource("1_t4")
+
+[node name="Floor_9_1" type="Sprite2D" parent="Floor"]
+position = Vector2(816, 370)
+texture = ExtResource("1_t1")
+
+[node name="Floor_9_2" type="Sprite2D" parent="Floor"]
+position = Vector2(784, 386)
+texture = ExtResource("1_t2")
+
+[node name="Floor_9_3" type="Sprite2D" parent="Floor"]
+position = Vector2(752, 402)
+texture = ExtResource("1_t3")
+
+[node name="Floor_9_4" type="Sprite2D" parent="Floor"]
+position = Vector2(720, 418)
+texture = ExtResource("1_t4")
+
+[node name="Floor_9_5" type="Sprite2D" parent="Floor"]
+position = Vector2(688, 434)
+texture = ExtResource("1_t1")
+
+[node name="Floor_9_6" type="Sprite2D" parent="Floor"]
+position = Vector2(656, 450)
+texture = ExtResource("1_t2")
+
+[node name="Floor_9_7" type="Sprite2D" parent="Floor"]
+position = Vector2(624, 466)
+texture = ExtResource("1_t3")
+
+[node name="Floor_9_8" type="Sprite2D" parent="Floor"]
+position = Vector2(592, 482)
+texture = ExtResource("1_t4")
+
+[node name="Floor_10_0" type="Sprite2D" parent="Floor"]
+position = Vector2(880, 370)
+texture = ExtResource("1_t3")
+
+[node name="Floor_10_1" type="Sprite2D" parent="Floor"]
+position = Vector2(848, 386)
+texture = ExtResource("1_t4")
+
+[node name="Floor_10_2" type="Sprite2D" parent="Floor"]
+position = Vector2(816, 402)
+texture = ExtResource("1_t1")
+
+[node name="Floor_10_3" type="Sprite2D" parent="Floor"]
+position = Vector2(784, 418)
+texture = ExtResource("1_t2")
+
+[node name="Floor_10_4" type="Sprite2D" parent="Floor"]
+position = Vector2(752, 434)
+texture = ExtResource("1_t3")
+
+[node name="Floor_10_5" type="Sprite2D" parent="Floor"]
+position = Vector2(720, 450)
+texture = ExtResource("1_t4")
+
+[node name="Floor_10_6" type="Sprite2D" parent="Floor"]
+position = Vector2(688, 466)
+texture = ExtResource("1_t1")
+
+[node name="Floor_10_7" type="Sprite2D" parent="Floor"]
+position = Vector2(656, 482)
+texture = ExtResource("1_t2")
+
+[node name="Floor_10_8" type="Sprite2D" parent="Floor"]
+position = Vector2(624, 498)
+texture = ExtResource("1_t3")
+
+[node name="Floor_11_0" type="Sprite2D" parent="Floor"]
+position = Vector2(912, 386)
+texture = ExtResource("1_t2")
+
+[node name="Floor_11_1" type="Sprite2D" parent="Floor"]
+position = Vector2(880, 402)
+texture = ExtResource("1_t3")
+
+[node name="Floor_11_2" type="Sprite2D" parent="Floor"]
+position = Vector2(848, 418)
+texture = ExtResource("1_t4")
+
+[node name="Floor_11_3" type="Sprite2D" parent="Floor"]
+position = Vector2(816, 434)
+texture = ExtResource("1_t1")
+
+[node name="Floor_11_4" type="Sprite2D" parent="Floor"]
+position = Vector2(784, 450)
+texture = ExtResource("1_t2")
+
+[node name="Floor_11_5" type="Sprite2D" parent="Floor"]
+position = Vector2(752, 466)
+texture = ExtResource("1_t3")
+
+[node name="Floor_11_6" type="Sprite2D" parent="Floor"]
+position = Vector2(720, 482)
+texture = ExtResource("1_t4")
+
+[node name="Floor_11_7" type="Sprite2D" parent="Floor"]
+position = Vector2(688, 498)
+texture = ExtResource("1_t1")
+
+[node name="Floor_11_8" type="Sprite2D" parent="Floor"]
+position = Vector2(656, 514)
+texture = ExtResource("1_t2")
+
+[node name="Floor_12_0" type="Sprite2D" parent="Floor"]
+position = Vector2(944, 402)
+texture = ExtResource("1_t1")
+
+[node name="Floor_12_1" type="Sprite2D" parent="Floor"]
+position = Vector2(912, 418)
+texture = ExtResource("1_t2")
+
+[node name="Floor_12_2" type="Sprite2D" parent="Floor"]
+position = Vector2(880, 434)
+texture = ExtResource("1_t3")
+
+[node name="Floor_12_3" type="Sprite2D" parent="Floor"]
+position = Vector2(848, 450)
+texture = ExtResource("1_t4")
+
+[node name="Floor_12_4" type="Sprite2D" parent="Floor"]
+position = Vector2(816, 466)
+texture = ExtResource("1_t1")
+
+[node name="Floor_12_5" type="Sprite2D" parent="Floor"]
+position = Vector2(784, 482)
+texture = ExtResource("1_t2")
+
+[node name="Floor_12_6" type="Sprite2D" parent="Floor"]
+position = Vector2(752, 498)
+texture = ExtResource("1_t3")
+
+[node name="Floor_12_7" type="Sprite2D" parent="Floor"]
+position = Vector2(720, 514)
+texture = ExtResource("1_t4")
+
+[node name="Floor_12_8" type="Sprite2D" parent="Floor"]
+position = Vector2(688, 530)
+texture = ExtResource("1_t1")
+
+[node name="Floor_13_0" type="Sprite2D" parent="Floor"]
+position = Vector2(976, 418)
+texture = ExtResource("1_t4")
+
+[node name="Floor_13_1" type="Sprite2D" parent="Floor"]
+position = Vector2(944, 434)
+texture = ExtResource("1_t1")
+
+[node name="Floor_13_2" type="Sprite2D" parent="Floor"]
+position = Vector2(912, 450)
+texture = ExtResource("1_t2")
+
+[node name="Floor_13_3" type="Sprite2D" parent="Floor"]
+position = Vector2(880, 466)
+texture = ExtResource("1_t3")
+
+[node name="Floor_13_4" type="Sprite2D" parent="Floor"]
+position = Vector2(848, 482)
+texture = ExtResource("1_t4")
+
+[node name="Floor_13_5" type="Sprite2D" parent="Floor"]
+position = Vector2(816, 498)
+texture = ExtResource("1_t1")
+
+[node name="Floor_13_6" type="Sprite2D" parent="Floor"]
+position = Vector2(784, 514)
+texture = ExtResource("1_t2")
+
+[node name="Floor_13_7" type="Sprite2D" parent="Floor"]
+position = Vector2(752, 530)
+texture = ExtResource("1_t3")
+
+[node name="Floor_13_8" type="Sprite2D" parent="Floor"]
+position = Vector2(720, 546)
+texture = ExtResource("1_t4")
+
+[node name="WallBack_0" type="Sprite2D" parent="."]
+z_index = 420
+position = Vector2(560, 210)
+offset = Vector2(0, -39)
+texture = ExtResource("1_t7")
+
+[node name="WallBack_1" type="Sprite2D" parent="."]
+z_index = 452
+position = Vector2(592, 226)
+offset = Vector2(0, -39)
+texture = ExtResource("1_t8")
+
+[node name="WallBack_2" type="Sprite2D" parent="."]
+z_index = 484
+position = Vector2(624, 242)
+offset = Vector2(0, -39)
+texture = ExtResource("1_t7")
+
+[node name="WallBack_3" type="Sprite2D" parent="."]
+z_index = 516
+position = Vector2(656, 258)
+offset = Vector2(0, -39)
+texture = ExtResource("1_t8")
+
+[node name="WallBack_4" type="Sprite2D" parent="."]
+z_index = 548
+position = Vector2(688, 274)
+offset = Vector2(0, -39)
+texture = ExtResource("1_t7")
+
+[node name="WallBack_5" type="Sprite2D" parent="."]
+z_index = 580
+position = Vector2(720, 290)
+offset = Vector2(0, -39)
+texture = ExtResource("1_t8")
+
+[node name="WallBack_8" type="Sprite2D" parent="."]
+z_index = 676
+position = Vector2(816, 338)
+offset = Vector2(0, -39)
+texture = ExtResource("1_t7")
+
+[node name="WallBack_9" type="Sprite2D" parent="."]
+z_index = 708
+position = Vector2(848, 354)
+offset = Vector2(0, -39)
+texture = ExtResource("1_t8")
+
+[node name="WallBack_10" type="Sprite2D" parent="."]
+z_index = 740
+position = Vector2(880, 370)
+offset = Vector2(0, -39)
+texture = ExtResource("1_t7")
+
+[node name="WallBack_11" type="Sprite2D" parent="."]
+z_index = 772
+position = Vector2(912, 386)
+offset = Vector2(0, -39)
+texture = ExtResource("1_t8")
+
+[node name="WallBack_12" type="Sprite2D" parent="."]
+z_index = 804
+position = Vector2(944, 402)
+offset = Vector2(0, -39)
+texture = ExtResource("1_t9")
+
+[node name="WallBack_13" type="Sprite2D" parent="."]
+z_index = 836
+position = Vector2(976, 418)
+offset = Vector2(0, -39)
+texture = ExtResource("1_t8")
+
+[node name="WallWest_1" type="Sprite2D" parent="."]
+z_index = 452
+position = Vector2(528, 226)
+offset = Vector2(0, -39)
+texture = ExtResource("1_t8")
+
+[node name="WallWest_2" type="Sprite2D" parent="."]
+z_index = 484
+position = Vector2(496, 242)
+offset = Vector2(0, -39)
+texture = ExtResource("1_t7")
+
+[node name="WallWest_3" type="Sprite2D" parent="."]
+z_index = 516
+position = Vector2(464, 258)
+offset = Vector2(0, -39)
+texture = ExtResource("1_t8")
+
+[node name="WallWest_4" type="Sprite2D" parent="."]
+z_index = 548
+position = Vector2(432, 274)
+offset = Vector2(0, -39)
+texture = ExtResource("1_t7")
+
+[node name="WallWest_5" type="Sprite2D" parent="."]
+z_index = 580
+position = Vector2(400, 290)
+offset = Vector2(0, -39)
+texture = ExtResource("1_t8")
+
+[node name="WallWest_6" type="Sprite2D" parent="."]
+z_index = 612
+position = Vector2(368, 306)
+offset = Vector2(0, -39)
+texture = ExtResource("1_t7")
+
+[node name="WallWest_7" type="Sprite2D" parent="."]
+z_index = 644
+position = Vector2(336, 322)
+offset = Vector2(0, -39)
+texture = ExtResource("1_t8")
+
+[node name="WallWest_8" type="Sprite2D" parent="."]
+z_index = 676
+position = Vector2(304, 338)
+offset = Vector2(0, -39)
+texture = ExtResource("1_t7")
+
+[node name="Arch" type="Sprite2D" parent="."]
+z_index = 676
+position = Vector2(784, 338)
+offset = Vector2(0, -64)
+texture = ExtResource("1_t10")
+
+[node name="Column_2_1" type="Sprite2D" parent="."]
+z_index = 516
+position = Vector2(592, 258)
+offset = Vector2(0, -55)
+texture = ExtResource("1_t12")
+
+[node name="Column_11_1" type="Sprite2D" parent="."]
+z_index = 804
+position = Vector2(880, 402)
+offset = Vector2(0, -55)
+texture = ExtResource("1_t12")
+
+[node name="LowSouth_0" type="Sprite2D" parent="."]
+z_index = 686
+position = Vector2(304, 338)
+offset = Vector2(0, -7)
+texture = ExtResource("1_t11")
+
+[node name="LowSouth_1" type="Sprite2D" parent="."]
+z_index = 718
+position = Vector2(336, 354)
+offset = Vector2(0, -7)
+texture = ExtResource("1_t11")
+
+[node name="LowSouth_2" type="Sprite2D" parent="."]
+z_index = 750
+position = Vector2(368, 370)
+offset = Vector2(0, -7)
+texture = ExtResource("1_t11")
+
+[node name="LowSouth_3" type="Sprite2D" parent="."]
+z_index = 782
+position = Vector2(400, 386)
+offset = Vector2(0, -7)
+texture = ExtResource("1_t11")
+
+[node name="LowSouth_4" type="Sprite2D" parent="."]
+z_index = 814
+position = Vector2(432, 402)
+offset = Vector2(0, -7)
+texture = ExtResource("1_t11")
+
+[node name="LowSouth_5" type="Sprite2D" parent="."]
+z_index = 846
+position = Vector2(464, 418)
+offset = Vector2(0, -7)
+texture = ExtResource("1_t11")
+
+[node name="LowSouth_6" type="Sprite2D" parent="."]
+z_index = 878
+position = Vector2(496, 434)
+offset = Vector2(0, -7)
+texture = ExtResource("1_t11")
+
+[node name="LowSouth_7" type="Sprite2D" parent="."]
+z_index = 910
+position = Vector2(528, 450)
+offset = Vector2(0, -7)
+texture = ExtResource("1_t11")
+
+[node name="LowSouth_8" type="Sprite2D" parent="."]
+z_index = 942
+position = Vector2(560, 466)
+offset = Vector2(0, -7)
+texture = ExtResource("1_t11")
+
+[node name="LowSouth_9" type="Sprite2D" parent="."]
+z_index = 974
+position = Vector2(592, 482)
+offset = Vector2(0, -7)
+texture = ExtResource("1_t11")
+
+[node name="LowSouth_10" type="Sprite2D" parent="."]
+z_index = 1006
+position = Vector2(624, 498)
+offset = Vector2(0, -7)
+texture = ExtResource("1_t11")
+
+[node name="LowSouth_11" type="Sprite2D" parent="."]
+z_index = 1038
+position = Vector2(656, 514)
+offset = Vector2(0, -7)
+texture = ExtResource("1_t11")
+
+[node name="LowSouth_12" type="Sprite2D" parent="."]
+z_index = 1070
+position = Vector2(688, 530)
+offset = Vector2(0, -7)
+texture = ExtResource("1_t11")
+
+[node name="LowSouth_13" type="Sprite2D" parent="."]
+z_index = 1102
+position = Vector2(720, 546)
+offset = Vector2(0, -7)
+texture = ExtResource("1_t11")
+
+[node name="LowEast_1" type="Sprite2D" parent="."]
+z_index = 878
+position = Vector2(944, 434)
+offset = Vector2(0, -7)
+texture = ExtResource("1_t11")
+
+[node name="LowEast_2" type="Sprite2D" parent="."]
+z_index = 910
+position = Vector2(912, 450)
+offset = Vector2(0, -7)
+texture = ExtResource("1_t11")
+
+[node name="LowEast_3" type="Sprite2D" parent="."]
+z_index = 942
+position = Vector2(880, 466)
+offset = Vector2(0, -7)
+texture = ExtResource("1_t11")
+
+[node name="LowEast_4" type="Sprite2D" parent="."]
+z_index = 974
+position = Vector2(848, 482)
+offset = Vector2(0, -7)
+texture = ExtResource("1_t11")
+
+[node name="LowEast_5" type="Sprite2D" parent="."]
+z_index = 1006
+position = Vector2(816, 498)
+offset = Vector2(0, -7)
+texture = ExtResource("1_t11")
+
+[node name="LowEast_6" type="Sprite2D" parent="."]
+z_index = 1038
+position = Vector2(784, 514)
+offset = Vector2(0, -7)
+texture = ExtResource("1_t11")
+
+[node name="LowEast_7" type="Sprite2D" parent="."]
+z_index = 1070
+position = Vector2(752, 530)
+offset = Vector2(0, -7)
+texture = ExtResource("1_t11")
+
+[node name="BonesA" type="Sprite2D" parent="."]
+z_index = 741
+position = Vector2(496, 370)
+offset = Vector2(0, -7)
+texture = ExtResource("1_t13")
+
+[node name="Rubble" type="Sprite2D" parent="."]
+z_index = 805
+position = Vector2(752, 402)
+offset = Vector2(0, -7)
+texture = ExtResource("1_t14")
+
+[node name="Candles" type="Sprite2D" parent="."]
+z_index = 645
+position = Vector2(656, 322)
+offset = Vector2(0, -11)
+texture = ExtResource("1_t15")
+
+[node name="BonesB" type="Sprite2D" parent="."]
+z_index = 1029
+position = Vector2(720, 514)
+offset = Vector2(0, -7)
+texture = ExtResource("1_t13")
+
+[node name="TorchL" type="AnimatedSprite2D" parent="."]
+z_index = 582
+position = Vector2(720, 290)
+offset = Vector2(0, -56)
+sprite_frames = SubResource("SpriteFrames_torch")
+animation = &"flicker"
+playing = true
+
+[node name="TorchR" type="AnimatedSprite2D" parent="."]
+z_index = 710
+position = Vector2(848, 354)
+offset = Vector2(0, -56)
+sprite_frames = SubResource("SpriteFrames_torch")
+animation = &"flicker"
+playing = true
+
+[node name="TorchW" type="AnimatedSprite2D" parent="."]
+z_index = 550
+position = Vector2(432, 274)
+offset = Vector2(0, -56)
+sprite_frames = SubResource("SpriteFrames_torch")
+animation = &"flicker"
+playing = true
+
+[node name="SkeletonA" type="Sprite2D" parent="."]
+z_index = 934
+position = Vector2(688, 466)
+offset = Vector2(0, -50)
+texture = ExtResource("1_t16")
+
+[node name="SkeletonB" type="Sprite2D" parent="."]
+z_index = 710
+position = Vector2(464, 354)
+offset = Vector2(0, -50)
+flip_h = true
+texture = ExtResource("1_t16")
+
+[node name="Gatekeeper" type="AnimatedSprite2D" parent="."]
+z_index = 806
+position = Vector2(624, 402)
+scale = Vector2(0.75, 0.75)
+offset = Vector2(0, -90)
+modulate = Color(1.3, 1.3, 1.3, 1)
+sprite_frames = SubResource("SpriteFrames_gk")
+animation = &"idle_down-right"
+playing = true
+
+[node name="TorchLightL" type="PointLight2D" parent="."]
+position = Vector2(720, 226)
+color = Color(1, 0.55, 0.2, 1)
+energy = 1.8
+texture = ExtResource("1_t17")
+texture_scale = 3.2
+
+[node name="TorchLightR" type="PointLight2D" parent="."]
+position = Vector2(848, 290)
+color = Color(1, 0.55, 0.2, 1)
+energy = 1.8
+texture = ExtResource("1_t17")
+texture_scale = 3.2
+
+[node name="TorchLightW" type="PointLight2D" parent="."]
+position = Vector2(432, 210)
+color = Color(1, 0.55, 0.2, 1)
+energy = 1.8
+texture = ExtResource("1_t17")
+texture_scale = 3.2
+
+[node name="WindowLight" type="PointLight2D" parent="."]
+position = Vector2(944, 362)
+color = Color(0.55, 0.7, 1, 1)
+energy = 1.3
+texture = ExtResource("1_t17")
+texture_scale = 2.0
+
+[node name="LanternLight" type="PointLight2D" parent="."]
+position = Vector2(642, 338)
+color = Color(1, 0.55, 0.2, 1)
+energy = 1.6
+texture = ExtResource("1_t17")
+texture_scale = 1.9
+
+[node name="RoomGlow" type="PointLight2D" parent="."]
+position = Vector2(640, 380)
+color = Color(1, 0.6, 0.25, 1)
+energy = 0.5
+texture = ExtResource("1_t17")
+texture_scale = 3.5
+
+[node name="VignetteLayer" type="CanvasLayer" parent="."]
+layer = 10
+
+[node name="Vignette" type="TextureRect" parent="VignetteLayer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("1_t18")
+
+[node name="CaptionLayer" type="CanvasLayer" parent="."]
+layer = 11
+
+[node name="Caption" type="Label" parent="CaptionLayer"]
+anchors_preset = 10
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -320.0
+offset_top = -38.0
+offset_right = 320.0
+offset_bottom = -12.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.78, 0.74, 0.66, 0.75)
+theme_override_font_sizes/font_size = 15
+text = "MORGATE first room - WASD to walk, mouse to face"
+horizontal_alignment = 1
